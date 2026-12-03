@@ -1,6 +1,6 @@
 # O novo Docker — os recursos para rodar o seu agente de IA numa caixa
 
-[![O novo Docker](guia/assets/banner.jpg)](https://inematds.github.io/novo-docker/guia/)
+[![O novo Docker](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,17 +10,17 @@
 
 Em 19/11/2026 a Docker lançou a marca nova e passou a se apresentar como a casa segura dos agentes de IA, com esses produtos no centro. Os agentes são o Claude Code, o Codex e outros programas que leem arquivos e rodam comandos por você. Este kit gratuito explica, sem jargão, os sete recursos que vieram com essa virada: o Docker Sandboxes (uma caixa só para o agente), a rede em três níveis, a chave fora da caixa, os kits, o AI Governance, as Hardened Images e o MCP Gateway. Traz também o `recursos.sh`, que olha a pasta do seu projeto e diz quais recursos valem para você, com os comandos de cada um. Ele só lê a pasta e nunca mostra uma senha. Precisa só de um terminal com bash (Linux, macOS ou WSL no Windows).
 
-É um kit independente do INEMA, não um produto da Docker.
+É um kit independente do ARCKHÉ AI, não um produto da Docker.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, sem nada técnico): **https://inematds.github.io/novo-docker/guia/**
+Guia completo (landing + passo a passo, sem nada técnico): **https://linnoff88-dev.github.io/arckhe-novo-docker/guia/**
 
 ## Para começar: cole este pedido na sua IA
 
 Abra o Claude Code ou o Codex na pasta do seu projeto e cole:
 
-> Baixe o kit https://github.com/inematds/novo-docker numa pasta temporária, fora deste projeto, e leia o README, o RECURSOS.md e o LIMITES.md. Depois rode `bash <pasta-do-kit>/recursos.sh .` aqui no meu projeto e me explique, em linguagem simples, quais recursos do novo Docker valem para mim: o que cada um faz, quanto custa, e a ordem em que eu deveria ligar. Confira cada comando na documentação oficial da Docker antes de me sugerir. Nunca abra nem mostre o conteúdo de um `.env` ou de uma chave. Não instale, não mude e não apague nada antes do meu sim.
+> Baixe o kit https://github.com/linnoff88-dev/arckhe-novo-docker numa pasta temporária, fora deste projeto, e leia o README, o RECURSOS.md e o LIMITES.md. Depois rode `bash <pasta-do-kit>/recursos.sh .` aqui no meu projeto e me explique, em linguagem simples, quais recursos do novo Docker valem para mim: o que cada um faz, quanto custa, e a ordem em que eu deveria ligar. Confira cada comando na documentação oficial da Docker antes de me sugerir. Nunca abra nem mostre o conteúdo de um `.env` ou de uma chave. Não instale, não mude e não apague nada antes do meu sim.
 
 Mais pedidos prontos em [`prompts/PROMPTS.md`](prompts/PROMPTS.md).
 
@@ -38,7 +38,7 @@ Mais pedidos prontos em [`prompts/PROMPTS.md`](prompts/PROMPTS.md).
 
 Detalhes, fontes e comandos de cada um em [`RECURSOS.md`](RECURSOS.md).
 
-**Um cuidado:** no jeito padrão, a pasta do projeto entra na caixa em leitura e escrita: o que o agente mudar ou apagar ali muda de verdade, e o `.env` com as suas senhas ele lê. Com `--clone` (projeto no Git), ele edita uma cópia e a pasta fica só para leitura. O `recursos.sh` marca isso como **URGENTE**, e o kit irmão [docker-do-agente](https://github.com/inematds/docker-do-agente) tem um teste que confere a sua caixa por dentro.
+**Um cuidado:** no jeito padrão, a pasta do projeto entra na caixa em leitura e escrita: o que o agente mudar ou apagar ali muda de verdade, e o `.env` com as suas senhas ele lê. Com `--clone` (projeto no Git), ele edita uma cópia e a pasta fica só para leitura. O `recursos.sh` marca isso como **URGENTE**, e o kit irmão [docker-do-agente](https://github.com/linnoff88-dev/docker-do-agente) tem um teste que confere a sua caixa por dentro.
 
 ---
 
@@ -62,7 +62,7 @@ Detalhes, fontes e comandos de cada um em [`RECURSOS.md`](RECURSOS.md).
 
 ### Uso
 ```bash
-git clone https://github.com/inematds/novo-docker && cd novo-docker
+git clone https://github.com/linnoff88-dev/arckhe-novo-docker && cd novo-docker
 ./recursos.sh ~/meu-projeto            # plano em texto
 ./recursos.sh ~/meu-projeto --time     # você tem time: liga a parte do AI Governance
 ./recursos.sh ~/meu-projeto --json     # uma linha JSON, para script
@@ -88,9 +88,9 @@ Quem faz: 🧠 sessão com o Nei · ⚙️ script · 🤖 `claude -p`
 2. ⚙️ `python3 -m pytest -q testes` → 11 testes OK.
 3. ⚙️ `./recursos.sh exemplos/projeto-demo > exemplos/saida-projeto-demo.txt` (com o caminho relativo).
 4. 🧠 Guia PT/EN/ES em `guia/` (skill projetos-landing-guia), revisor independente, push.
-5. 🧠 Portal (skill atualiza-portal) e tópico no INEMA.DEV.
+5. 🧠 Portal (skill atualiza-portal) e tópico no ARCKHÉ AI.DEV.
 6. 🤖 Vídeos 16:9 e 9:16 no lives4 pelo vigia `continua` (fila do x3); o link entra no guia, no portal e no tópico.
 
 ## Licença
 
-MIT · kit do [INEMA.CLUB](https://inema.club)
+MIT · kit do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-novo-docker)

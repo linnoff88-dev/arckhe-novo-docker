@@ -1,6 +1,6 @@
 # The new Docker — the features for running your AI agent in a box
 
-[![The new Docker](guia/assets/banner-en.jpg)](https://inematds.github.io/novo-docker/guia/en/)
+[![The new Docker](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,17 +10,17 @@
 
 On November 19, 2026, Docker launched its new brand and began presenting itself as the safe home for AI agents, with these products front and center. The agents are Claude Code, Codex and other programs that read files and run commands for you. This free kit explains, without jargon, the seven features that came with this shift: Docker Sandboxes (a box just for the agent), the network in three levels, the key outside the box, kits, AI Governance, Hardened Images and MCP Gateway. It also includes `recursos.sh`, which looks at your project folder and tells you which features apply to you, with the commands for each one. It only reads the folder and never shows a password. All you need is a terminal with bash (Linux, macOS or WSL on Windows).
 
-It is an independent INEMA kit, not a Docker product.
+It is an independent ARCKHÉ AI kit, not a Docker product.
 
 ## 📖 User guide
 
-Full guide (landing page + step by step, nothing technical): **https://inematds.github.io/novo-docker/guia/en/**
+Full guide (landing page + step by step, nothing technical): **https://linnoff88-dev.github.io/arckhe-novo-docker/guia/en/**
 
 ## To get started: paste this request into your AI
 
 Open Claude Code or Codex in your project folder and paste:
 
-> Download the kit https://github.com/inematds/novo-docker into a temporary folder, outside this project, and read the README, RECURSOS.md and LIMITES.md. Then run `bash <kit-folder>/recursos.sh .` here in my project and explain to me, in plain language, which features of the new Docker apply to me: what each one does, how much it costs, and the order in which I should turn them on. Check every command against Docker's official documentation before suggesting it to me. Never open or show the contents of a `.env` or a key. Do not install, change or delete anything before I say yes.
+> Download the kit https://github.com/linnoff88-dev/arckhe-novo-docker into a temporary folder, outside this project, and read the README, RECURSOS.md and LIMITES.md. Then run `bash <kit-folder>/recursos.sh .` here in my project and explain to me, in plain language, which features of the new Docker apply to me: what each one does, how much it costs, and the order in which I should turn them on. Check every command against Docker's official documentation before suggesting it to me. Never open or show the contents of a `.env` or a key. Do not install, change or delete anything before I say yes.
 
 More ready-made requests in [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (in Portuguese).
 
@@ -38,7 +38,7 @@ More ready-made requests in [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (in Portu
 
 Details, sources and commands for each one in [`RECURSOS.md`](RECURSOS.md) (in Portuguese).
 
-**One caution:** by default, the project folder goes into the box with read and write access: whatever the agent changes or deletes there really changes, and it can read the `.env` with your passwords. With `--clone` (project in Git), it edits a copy and the folder is read-only. `recursos.sh` flags this as **URGENTE**, and the sister kit [docker-do-agente](https://github.com/inematds/docker-do-agente) has a test that checks your box from the inside.
+**One caution:** by default, the project folder goes into the box with read and write access: whatever the agent changes or deletes there really changes, and it can read the `.env` with your passwords. With `--clone` (project in Git), it edits a copy and the folder is read-only. `recursos.sh` flags this as **URGENTE**, and the sister kit [docker-do-agente](https://github.com/linnoff88-dev/docker-do-agente) has a test that checks your box from the inside.
 
 ---
 
@@ -62,7 +62,7 @@ Details, sources and commands for each one in [`RECURSOS.md`](RECURSOS.md) (in P
 
 ### Usage
 ```bash
-git clone https://github.com/inematds/novo-docker && cd novo-docker
+git clone https://github.com/linnoff88-dev/arckhe-novo-docker && cd novo-docker
 ./recursos.sh ~/meu-projeto            # plano em texto
 ./recursos.sh ~/meu-projeto --time     # você tem time: liga a parte do AI Governance
 ./recursos.sh ~/meu-projeto --json     # uma linha JSON, para script
@@ -88,9 +88,9 @@ Who does it: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p`
 2. ⚙️ `python3 -m pytest -q testes` → 11 tests OK.
 3. ⚙️ `./recursos.sh exemplos/projeto-demo > exemplos/saida-projeto-demo.txt` (with the relative path).
 4. 🧠 PT/EN/ES guide in `guia/` (projetos-landing-guia skill), independent reviewer, push.
-5. 🧠 Portal (atualiza-portal skill) and topic on INEMA.DEV.
+5. 🧠 Portal (atualiza-portal skill) and topic on ARCKHÉ AI.DEV.
 6. 🤖 16:9 and 9:16 videos on lives4 via the `continua` watcher (x3 queue); the link goes into the guide, the portal and the topic.
 
 ## License
 
-MIT · kit by [INEMA.CLUB](https://inema.club)
+MIT · kit by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-novo-docker)

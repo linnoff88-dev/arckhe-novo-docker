@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-novo-docker — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-novo-docker/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-novo-docker</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-novo-docker/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-novo-docker/guia/">Guia</a></div>
+<div class="wrap">
+<h1>O novo Docker — os recursos para rodar o seu agente de IA numa caixa</h1>
+<p><a href="capa/capa.png">![O novo Docker</a>](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/)</p>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<p><strong>O novo Docker põe o seu agente de IA numa caixa: o Claude Code e o Codex trabalham sozinhos longe do resto do seu computador e sem ver a sua chave. Aqui estão os recursos, para quem é cada um e quanto custa.</strong></p>
+<h2>O que é</h2>
+<p>Em 19/11/2026 a Docker lançou a marca nova e passou a se apresentar como a casa segura dos agentes de IA, com esses produtos no centro. Os agentes são o Claude Code, o Codex e outros programas que leem arquivos e rodam comandos por você. Este kit gratuito explica, sem jargão, os sete recursos que vieram com essa virada: o Docker Sandboxes (uma caixa só para o agente), a rede em três níveis, a chave fora da caixa, os kits, o AI Governance, as Hardened Images e o MCP Gateway. Traz também o <code>recursos.sh</code>, que olha a pasta do seu projeto e diz quais recursos valem para você, com os comandos de cada um. Ele só lê a pasta e nunca mostra uma senha. Precisa só de um terminal com bash (Linux, macOS ou WSL no Windows).</p>
+<p>É um kit independente do ARCKHÉ AI, não um produto da Docker.</p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo (landing + passo a passo, sem nada técnico): <strong>https://linnoff88-dev.github.io/arckhe-novo-docker/guia/</strong></p>
+<h2>Para começar: cole este pedido na sua IA</h2>
+<p>Abra o Claude Code ou o Codex na pasta do seu projeto e cole:</p>
+<p>> Baixe o kit https://github.com/linnoff88-dev/arckhe-novo-docker numa pasta temporária, fora deste projeto, e leia o README, o RECURSOS.md e o LIMITES.md. Depois rode <code>bash <pasta-do-kit>/recursos.sh .</code> aqui no meu projeto e me explique, em linguagem simples, quais recursos do novo Docker valem para mim: o que cada um faz, quanto custa, e a ordem em que eu deveria ligar. Confira cada comando na documentação oficial da Docker antes de me sugerir. Nunca abra nem mostre o conteúdo de um <code>.env</code> ou de uma chave. Não instale, não mude e não apague nada antes do meu sim.</p>
+<p>Mais pedidos prontos em <a href="prompts/PROMPTS.md"><code>prompts/PROMPTS.md</code></a>.</p>
+<h2>Os recursos em uma tabela</h2>
+<table>
+<tr><th>#</th><th>recurso</th><th>o que faz por você</th><th>novo?</th><th>custo</th></tr>
+<tr><th>1</th><th>**Docker Sandboxes** (`sbx`)</th><th>o agente roda numa máquina virtual só dele, longe do resto do computador; com `--clone`, mexe numa cópia do projeto</th><th>no topo do menu (NEW)</th><th>grátis no seu computador; nuvem de US$ 0,07 a 1,12 por hora</th></tr>
+<tr><th>2</th><th>**Rede em três níveis**</th><th>aberta, equilibrada (só o básico) ou fechada; libera um endereço por vez</th><th>com o Sandboxes</th><th>grátis</th></tr>
+<tr><th>3</th><th>**Chave fora da caixa**</th><th>a chave fica no seu computador; o agente vê só `proxy-managed`</th><th>com o Sandboxes</th><th>grátis</th></tr>
+<tr><th>4</th><th>**Kits**</th><th>soma um poder ao agente (ex.: ler a web pelo Firecrawl) liberando um único endereço</th><th>Early Access (16/11)</th><th>—</th></tr>
+<tr><th>5</th><th>**AI Governance**</th><th>a empresa define as regras uma vez e elas valem em toda máquina, com registro</th><th>no topo do menu (NEW)</th><th>sob consulta</th></tr>
+<tr><th>6</th><th>**Hardened Images**</th><th>imagens enxutas, quase zero falhas conhecidas, sem root</th><th>já existia (grátis desde 17/12/2025), agora no centro</th><th>Community grátis</th></tr>
+<tr><th>7</th><th>**MCP Gateway**</th><th>os servidores MCP rodam isolados, com a chave e o registro de cada chamada</th><th>já existia (aberto), versão empresa por convite</th><th>aberto grátis</th></tr>
+</table>
+<p>Detalhes, fontes e comandos de cada um em <a href="RECURSOS.md"><code>RECURSOS.md</code></a>.</p>
+<p><strong>Um cuidado:</strong> no jeito padrão, a pasta do projeto entra na caixa em leitura e escrita: o que o agente mudar ou apagar ali muda de verdade, e o <code>.env</code> com as suas senhas ele lê. Com <code>--clone</code> (projeto no Git), ele edita uma cópia e a pasta fica só para leitura. O <code>recursos.sh</code> marca isso como <strong>URGENTE</strong>, e o kit irmão <a href="https://github.com/linnoff88-dev/docker-do-agente">docker-do-agente</a> tem um teste que confere a sua caixa por dentro.</p>
+<p>---</p>
+<h2>Instalação técnica</h2>
+<h3>Pré-requisitos</h3>
+<ul>
+<li><code>bash</code>, <code>find</code>, <code>grep</code>, <code>sed</code> (Linux, macOS ou WSL).</li>
+<li>Para os testes: <code>python3</code>.</li>
+<li>Para USAR os recursos: o <code>sbx</code> (Sandboxes), uma conta Docker grátis (Hardened Images) ou o Docker Desktop 4.62+ com o MCP Toolkit (MCP Gateway). O kit não instala nada disso.</li>
+</ul>
+<h3>Arquivos</h3>
+<table>
+<tr><th>arquivo</th><th>o que é</th></tr>
+<tr><th>`recursos.sh`</th><th>lê a pasta do projeto e monta o plano: quais recursos usar e os comandos de cada um</th></tr>
+<tr><th>`RECURSOS.md`</th><th>os 7 recursos: o que faz, para quem, custo, comandos e fonte oficial</th></tr>
+<tr><th>`testes/test_recursos.py`</th><th>11 testes offline</th></tr>
+<tr><th>`exemplos/projeto-demo/`</th><th>projeto de mentira (Node, Postgres, `.env` falso, MCP)</th></tr>
+<tr><th>`exemplos/saida-projeto-demo.txt`</th><th>saída real do `recursos.sh` no projeto de mentira (28/11/2026)</th></tr>
+<tr><th>`LIMITES.md`</th><th>o que o kit não garante e o que não foi testado</th></tr>
+<tr><th>`prompts/PROMPTS.md`</th><th>pedidos prontos para colar no agente</th></tr>
+</table>
+<h3>Uso</h3>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-novo-docker &amp;&amp; cd novo-docker
+./recursos.sh ~/meu-projeto            # plano em texto
+./recursos.sh ~/meu-projeto --time     # você tem time: liga a parte do AI Governance
+./recursos.sh ~/meu-projeto --json     # uma linha JSON, para script
+</pre>
+<p>Saída: <code>0</code> = plano feito · <code>2</code> = erro de uso. Cada recurso vem marcado <code>[use]</code>, <code>[URGENTE]</code>, <code>[opcional]</code> ou <code>[espera]</code>, com o porquê e os comandos. Linhas com <code>$</code> são comandos; linhas com <code>→</code> são instruções.</p>
+<p>O que ele olha: <code>CLAUDE.md</code>/<code>.claude</code>, <code>AGENTS.md</code>/<code>.codex</code>, <code>GEMINI.md</code>, <code>.cursor</code> (agente); <code>package.json</code>, <code>requirements.txt</code>/<code>pyproject.toml</code>, <code>go.mod</code>, <code>Cargo.toml</code> (endereços de pacote); <code>.env*</code> (só os NOMES das variáveis, nunca o valor; <code>.env.example</code> não conta); <code>Dockerfile*</code> e <code>compose*.yml</code> (imagens oficiais que têm versão blindada); <code>.mcp.json</code>, <code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, <code>.claude/settings*.json</code> (servidores MCP).</p>
+<h3>Testes</h3>
+<pre>
+python3 -m pytest -q testes      # ou: python3 testes/test_recursos.py
+</pre>
+<p>Os 11 casos: pasta vazia dá os 7 recursos · com Git sugere <code>--clone</code>, sem Git avisa · acha Claude e Codex · <code>.env</code> vira <code>sbx secret set</code> <strong>sem mostrar o valor</strong> · <code>.env.example</code> não conta · rede pelos pacotes · imagens oficiais viram <code>dhi.io/…</code> (imagem de empresa não) · MCP vira Gateway · <code>--time</code> liga o Governance · não muda nada na pasta · erro de uso sai com 2. Resultado em 28/11/2026: 11/11 OK.</p>
+<h3>Limites</h3>
+<p>Ver <a href="LIMITES.md"><code>LIMITES.md</code></a>. Principal: <strong>os comandos do <code>sbx</code>, dos kits, das Hardened Images e do MCP Gateway saem da documentação oficial (lida em 28/11/2026) e não foram rodados na máquina onde o kit foi feito.</strong> O que roda aqui é o <code>recursos.sh</code>, que só lê a pasta.</p>
+<h2>O processo, do início ao fim</h2>
+<p>Quem faz: 🧠 sessão com o Nei · ⚙️ script · 🤖 <code>claude -p</code></p>
+<p>1. 🧠 Ler as páginas oficiais (docs.docker.com, docker.com/blog) e atualizar <code>RECURSOS.md</code> com a data da leitura.</p>
+<p>2. ⚙️ <code>python3 -m pytest -q testes</code> → 11 testes OK.</p>
+<p>3. ⚙️ <code>./recursos.sh exemplos/projeto-demo > exemplos/saida-projeto-demo.txt</code> (com o caminho relativo).</p>
+<p>4. 🧠 Guia PT/EN/ES em <code>guia/</code> (skill projetos-landing-guia), revisor independente, push.</p>
+<p>5. 🧠 Portal (skill atualiza-portal) e tópico no ARCKHÉ AI.DEV.</p>
+<p>6. 🤖 Vídeos 16:9 e 9:16 no lives4 pelo vigia <code>continua</code> (fila do x3); o link entra no guia, no portal e no tópico.</p>
+<h2>Licença</h2>
+<p>MIT · kit do <a href="https://linnoff88-dev.github.io/arckhe-novo-docker">ARCKHÉ AI</a></p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-novo-docker">arckhe-novo-docker</a></div>
+</body>
+</html>

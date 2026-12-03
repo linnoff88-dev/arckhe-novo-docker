@@ -6,36 +6,37 @@
 -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The new Docker — the features to run your AI agent in a box</title>
-<meta name="description" content="Free INEMA kit. On Nov 19, 2026 Docker became the home of AI agents: Sandboxes, a 3-level network, keys outside the box, kits, AI Governance, Hardened Images and MCP Gateway. What each one does, who it is for and what it costs.">
+<meta name="description" content="Free ARCKHÉ AI kit. On Nov 19, 2026 Docker became the home of AI agents: Sandboxes, a 3-level network, keys outside the box, kits, AI Governance, Hardened Images and MCP Gateway. What each one does, who it is for and what it costs.">
 <meta property="og:title" content="The new Docker — your agent gets a box, and the key stays out">
-<meta property="og:description" content="The seven features of the new Docker explained without jargon, plus a request for your AI to tell which ones fit your project. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/novo-docker/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/novo-docker/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/novo-docker/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/novo-docker/guia/es/">
+<meta property="og:description" content="The seven features of the new Docker explained without jargon, plus a request for your AI to tell which ones fit your project. Free at https://linnoff88-dev.github.io/arckhe-novo-docker.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-novo-docker/guia/assets/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-novo-docker/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-novo-docker/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-novo-docker/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -45,7 +46,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -57,7 +58,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -66,11 +67,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -163,7 +164,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -200,7 +201,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nomefX{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -282,12 +283,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -381,9 +382,9 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-novo-docker" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-novo-docker" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Sections">
     <a href="#jeitos">7 features</a><a href="#importantes">Key questions</a><a href="#comecar">In practice</a><a href="#video">Videos</a><a href="#prova">Measured</a>
@@ -404,7 +405,7 @@
     </h1>
     <p class="lead">Since Nov 19, 2026, Docker has been the home of AI agents such as Claude Code and Codex. They work on their own in a box that is theirs alone, away from the rest of your computer and without seeing your key. Here are the seven features Docker put center stage, who each one is for and how much it costs.</p>
   </div>
-  <figure class="f2"><img src="../assets/banner-en.jpg" alt="The new Docker: the features for your AI agent" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../assets/../capa/capa.png" alt="The new Docker: the features for your AI agent" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copy the request and get started
@@ -436,7 +437,7 @@
     <li><b>Hardened Images</b>: lean, free images;</li>
     <li><b>MCP Gateway</b>: the agent's tools in a box too.</li>
   </ul>
-  <p class="mut">The kit also includes a program that looks at your project folder and tells you which of these features are worth it for you. It is an independent INEMA kit, not a Docker product.</p>
+  <p class="mut">The kit also includes a program that looks at your project folder and tells you which of these features are worth it for you. It is an independent ARCKHÉ AI kit, not a Docker product.</p>
 </div></div></section>
 
 <!-- ========== PARA QUEM ========== -->
@@ -461,7 +462,7 @@
 
 <!-- ========== COMO FUNCIONA ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="The new Docker features: Sandboxes, network in 3 levels, key outside the box, kits, AI Governance and Hardened Images" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="../assets/../capa/capa.png" alt="The new Docker features: Sandboxes, network in 3 levels, key outside the box, kits, AI Governance and Hardened Images" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">How it works</p>
   <h2>How the kit tells you what is worth it for you, in 3 steps</h2>
@@ -733,7 +734,7 @@
     </div>
     <div class="bloco">
       <h3>Want to check from the inside?</h3>
-      <p>The sister kit <a href="https://inematds.github.io/docker-do-agente/guia/" target="_blank" rel="noopener">docker-do-agente</a> runs a test inside the box and tells you what the agent can see, without showing any password.</p>
+      <p>The sister kit <a href="https://linnoff88-dev.github.io/arckhe-novo-docker/guia/" target="_blank" rel="noopener">docker-do-agente</a> runs a test inside the box and tells you what the agent can see, without showing any password.</p>
     </div>
   </div>
   </div>
@@ -779,13 +780,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the request</span></button>
     </div>
-<pre id="pedidoTxt">Download the kit https://github.com/inematds/novo-docker into a temporary folder, outside this project, and read the README, RECURSOS.md and LIMITES.md. Then run bash &lt;kit-folder&gt;/recursos.sh . here in my project and explain to me, in plain language, which features of the new Docker are worth it for me: what each one does, how much it costs, and the order in which I should turn them on. Check every command against Docker's official documentation before suggesting it to me. Never open or show the contents of a .env file or a key. Do not install, change or delete anything before I say yes.</pre>
+<pre id="pedidoTxt">Download the kit https://github.com/linnoff88-dev/arckhe-novo-docker into a temporary folder, outside this project, and read the README, RECURSOS.md and LIMITES.md. Then run bash &lt;kit-folder&gt;/recursos.sh . here in my project and explain to me, in plain language, which features of the new Docker are worth it for me: what each one does, how much it costs, and the order in which I should turn them on. Check every command against Docker's official documentation before suggesting it to me. Never open or show the contents of a .env file or a key. Do not install, change or delete anything before I say yes.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>Just want to understand, without installing?</h3><p class="mut">The seven animated features above are the whole explanation. The program's result on a sample project is under <a href="#prova">Measured</a>.</p></div>
-    <div class="bloco"><h3>Where to download?</h3><p class="mut">The kit has no installer: it is a small program that only needs the terminal. <a href="https://github.com/inematds/novo-docker/archive/refs/heads/main.zip">Download the kit ZIP</a> or see the <a href="https://github.com/inematds/novo-docker" target="_blank" rel="noopener">repository</a>. Docker Sandboxes can be downloaded from <a href="https://docs.docker.com/ai/sandboxes/" target="_blank" rel="noopener">Docker's site</a>.</p></div>
-    <div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands for each feature, with their sources, are in <a href="https://github.com/inematds/novo-docker/blob/main/RECURSOS.md" target="_blank" rel="noopener">RECURSOS.md</a>, and the kit installation is in the <a href="https://github.com/inematds/novo-docker#instalação-técnica" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Where to download?</h3><p class="mut">The kit has no installer: it is a small program that only needs the terminal. <a href="https://github.com/linnoff88-dev/arckhe-novo-docker/archive/refs/heads/main.zip">Download the kit ZIP</a> or see the <a href="https://github.com/linnoff88-dev/arckhe-novo-docker" target="_blank" rel="noopener">repository</a>. Docker Sandboxes can be downloaded from <a href="https://docs.docker.com/ai/sandboxes/" target="_blank" rel="noopener">Docker's site</a>.</p></div>
+    <div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands for each feature, with their sources, are in <a href="https://github.com/linnoff88-dev/arckhe-novo-docker/blob/main/RECURSOS.md" target="_blank" rel="noopener">RECURSOS.md</a>, and the kit installation is in the <a href="https://github.com/linnoff88-dev/arckhe-novo-docker#instalação-técnica" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -830,7 +831,7 @@
       </ul>
     </div>
   </div>
-  <p class="nao-medido"><b>Not measured:</b> Docker Sandboxes, the kits, AI Governance, Hardened Images and MCP Gateway were not installed or run here. The Sandboxes installer for Linux modifies the Docker that runs other services on this machine. The full output is in the <a href="https://github.com/inematds/novo-docker/blob/main/exemplos/saida-projeto-demo.txt" target="_blank" rel="noopener">repository</a>.</p>
+  <p class="nao-medido"><b>Not measured:</b> Docker Sandboxes, the kits, AI Governance, Hardened Images and MCP Gateway were not installed or run here. The Sandboxes installer for Linux modifies the Docker that runs other services on this machine. The full output is in the <a href="https://github.com/linnoff88-dev/arckhe-novo-docker/blob/main/exemplos/saida-projeto-demo.txt" target="_blank" rel="noopener">repository</a>.</p>
 </div></section>
 
 <!-- ========== PERGUNTAS ========== -->
@@ -843,14 +844,14 @@
     <details><summary>Do I need Docker Desktop?</summary><p>For the agent's box (Sandboxes), no: it has its own program, sbx. For the simplest way to use MCP Gateway, yes, with MCP Toolkit turned on.</p></details>
     <details><summary>Does it work on Windows?</summary><p>The agent's box does: Docker has an installer for Windows. This kit's program runs inside WSL (the Linux that runs on Windows).</p></details>
     <details><summary>What about the Docker I already use?</summary><p>It stays. According to Docker, the container isn't going anywhere; the agent features are added to it.</p></details>
-    <details><summary>Is this kit from Docker?</summary><p>No. It is an independent, free INEMA kit. The facts about Docker come from the official documentation and website, read on Nov 28, 2026.</p></details>
+    <details><summary>Is this kit from Docker?</summary><p>No. It is an independent, free ARCKHÉ AI kit. The facts about Docker come from the official documentation and website, read on Nov 28, 2026.</p></details>
   </div>
 </div></div></section>
 
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>What about you: which of these features will you turn on first for your agent?</h2>
-  <p>Paste the request, see what is worth it for your project and find other free kits at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right on the web.</p>
+  <p>Paste the request, see what is worth it for your project and find other free kits at <a href="https://linnoff88-dev.github.io/arckhe-novo-docker" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-novo-docker</a>, right on the web.</p>
   <div class="cta"><a class="btn" href="#comecar">Go to the request</a></div>
 </div></section>
 
@@ -858,9 +859,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>The new Docker · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/novo-docker" target="_blank" rel="noopener">GitHub</a>
+    <span>The new Docker · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-novo-docker" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-novo-docker" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

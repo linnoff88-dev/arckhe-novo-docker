@@ -176,5 +176,5 @@ for l in "${REC[@]}"; do
   fi
   echo
 done
-echo "Confira a sua caixa antes de soltar o agente: https://github.com/inematds/docker-do-agente (fronteira.sh)"
+echo "Confira a sua caixa antes de soltar o agente: https://github.com/linnoff88-dev/docker-do-agente (fronteira.sh)"
 exit 0

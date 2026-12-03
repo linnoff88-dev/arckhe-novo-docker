@@ -42,4 +42,4 @@ O NOVO DOCKER NO SEU PROJETO — exemplos/projeto-demo
      $ docker mcp profile server add projeto-demo --server catalog://mcp/docker-mcp-catalog/<servidor>
      → no app: "command": "docker", "args": ["mcp", "gateway", "run", "--profile", "projeto-demo"]
 
-Confira a sua caixa antes de soltar o agente: https://github.com/inematds/docker-do-agente (fronteira.sh)
+Confira a sua caixa antes de soltar o agente: https://github.com/linnoff88-dev/docker-do-agente (fronteira.sh)
