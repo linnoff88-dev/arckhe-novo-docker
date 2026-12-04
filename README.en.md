@@ -1,6 +1,6 @@
 # The new Docker — the features for running your AI agent in a box
 
-[![The new Docker](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/en/)
+[![The new Docker](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/)](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -38,7 +38,7 @@ More ready-made requests in [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (in Portu
 
 Details, sources and commands for each one in [`RECURSOS.md`](RECURSOS.md) (in Portuguese).
 
-**One caution:** by default, the project folder goes into the box with read and write access: whatever the agent changes or deletes there really changes, and it can read the `.env` with your passwords. With `--clone` (project in Git), it edits a copy and the folder is read-only. `recursos.sh` flags this as **URGENTE**, and the sister kit [docker-do-agente](https://github.com/linnoff88-dev/docker-do-agente) has a test that checks your box from the inside.
+**One caution:** by default, the project folder goes into the box with read and write access: whatever the agent changes or deletes there really changes, and it can read the `.env` with your passwords. With `--clone` (project in Git), it edits a copy and the folder is read-only. `recursos.sh` flags this as **URGENTE**, and the sister kit [docker-do-agente](https://github.com/linnoff88-dev/arckhe-docker-do-agente) has a test that checks your box from the inside.
 
 ---
 

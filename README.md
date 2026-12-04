@@ -38,7 +38,7 @@ Mais pedidos prontos em [`prompts/PROMPTS.md`](prompts/PROMPTS.md).
 
 Detalhes, fontes e comandos de cada um em [`RECURSOS.md`](RECURSOS.md).
 
-**Um cuidado:** no jeito padrão, a pasta do projeto entra na caixa em leitura e escrita: o que o agente mudar ou apagar ali muda de verdade, e o `.env` com as suas senhas ele lê. Com `--clone` (projeto no Git), ele edita uma cópia e a pasta fica só para leitura. O `recursos.sh` marca isso como **URGENTE**, e o kit irmão [docker-do-agente](https://github.com/linnoff88-dev/docker-do-agente) tem um teste que confere a sua caixa por dentro.
+**Um cuidado:** no jeito padrão, a pasta do projeto entra na caixa em leitura e escrita: o que o agente mudar ou apagar ali muda de verdade, e o `.env` com as suas senhas ele lê. Com `--clone` (projeto no Git), ele edita uma cópia e a pasta fica só para leitura. O `recursos.sh` marca isso como **URGENTE**, e o kit irmão [docker-do-agente](https://github.com/linnoff88-dev/arckhe-docker-do-agente) tem um teste que confere a sua caixa por dentro.
 
 ---
 

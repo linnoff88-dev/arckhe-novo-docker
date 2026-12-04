@@ -1,6 +1,6 @@
 # El nuevo Docker: los recursos para ejecutar tu agente de IA en una caja
 
-[![El nuevo Docker](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/es/)
+[![El nuevo Docker](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/)](https://linnoff88-dev.github.io/arckhe-novo-docker/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -38,7 +38,7 @@ Más pedidos listos en [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (en portugués
 
 Detalles, fuentes y comandos de cada uno en [`RECURSOS.md`](RECURSOS.md) (en portugués).
 
-**Una precaución:** en el modo predeterminado, la carpeta del proyecto entra en la caja con permiso de lectura y escritura: lo que el agente cambie o borre ahí cambia de verdad, y puede leer el `.env` con tus contraseñas. Con `--clone` (proyecto en Git), edita una copia y la carpeta queda solo de lectura. `recursos.sh` lo marca como **URGENTE**, y el kit hermano [docker-do-agente](https://github.com/linnoff88-dev/docker-do-agente) tiene una prueba que revisa tu caja por dentro.
+**Una precaución:** en el modo predeterminado, la carpeta del proyecto entra en la caja con permiso de lectura y escritura: lo que el agente cambie o borre ahí cambia de verdad, y puede leer el `.env` con tus contraseñas. Con `--clone` (proyecto en Git), edita una copia y la carpeta queda solo de lectura. `recursos.sh` lo marca como **URGENTE**, y el kit hermano [docker-do-agente](https://github.com/linnoff88-dev/arckhe-docker-do-agente) tiene una prueba que revisa tu caja por dentro.
 
 ---
 
