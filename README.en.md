@@ -93,4 +93,4 @@ Who does it: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p`
 
 ## License
 
-MIT · kit by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-novo-docker)
+MIT · kit by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-novo-docker/)
